@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="zh-tw">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>品質數據確認</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            background-color: #f4f4f4;
+            padding: 20px;
+        }
+        .main-container {
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            padding: 25px;
+        }
+        .header-section {
+            background-color: #f0f8ff;
+            border: 1px solid #e6f2ff;
+            border-radius: 6px;
+            padding: 15px;
+            margin-bottom: 20px;
+        }
+        .input-group {
+            margin-bottom: 10px;
+        }
+        .input-group-text {
+            background-color: #e9ecef;
+            font-weight: 500;
+            min-width: 80px;
+            justify-content: center;
+        }
+        .data-table {
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+        }
+        .data-table thead {
+            background-color: #f8f9fa;
+        }
+        .action-buttons {
+            margin-bottom: 15px;
+        }
+        .action-buttons .btn {
+            margin-right: 10px;
+            padding: 8px 15px;
+        }
+        
+        @media (max-width: 768px) {
+            .input-group {
+                flex-direction: column;
+            }
+            .input-group > * {
+                margin-bottom: 5px;
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container-fluid main-container">
+        <div class="header-section">
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="input-group">
+                        <span class="input-group-text">批號</span>
+                        <input type="text" class="form-control" value="5B101AL" readonly>
+                    </div>
+                    <div class="input-group">
+                        <span class="input-group-text">工單</span>
+                        <input type="text" class="form-control" value="1A012-25020343" readonly>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="input-group">
+                        <span class="input-group-text">品名</span>
+                        <input type="text" class="form-control" value="F1H" readonly>
+                    </div>
+                    <div class="input-group">
+                        <span class="input-group-text">料號</span>
+                        <input type="text" class="form-control" value="C02-02031" readonly>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="input-group">
+                        <span class="input-group-text">群組</span>
+                        <input type="text" class="form-control" value="JSR-OQC(Analysis)" readonly>
+                    </div>
+                    <div class="input-group">
+                        <span class="input-group-text">檔名</span>
+                        <select class="form-select">
+                            <option selected>CMS-F1H</option>
+                            <option>其他檔案</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+            <div class="row mt-3">
+                <div class="col-md-6">
+                    <div class="input-group">
+                        <span class="input-group-text">機台</span>
+                        <select class="form-select">
+                            <option selected>Q32-2</option>
+                            <option>Q47-1</option>
+                        </select>
+                    </div>
+                    <div class="input-group">
+                        <span class="input-group-text">狀態</span>
+                        <input type="text" class="form-control" value="待輸入" readonly>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="input-group">
+                        <span class="input-group-text">檢驗項目</span>
+                        <select class="form-select">
+                            <option selected>Surface Tension-初</option>
+                            <option>Surface Tension-中</option>
+                            <option>Surface Tension-後</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="action-buttons text-end">
+            <button class="btn btn-success">暫存資料</button>
+            <button class="btn btn-primary">傳送 SPC</button>
+            <button class="btn btn-secondary">離開</button>
+        </div>
+
+        <table class="table table-bordered table-hover data-table">
+            <thead>
+                <tr>
+                    <th>管制項目</th>
+                    <th>單位</th>
+                    <th>下限</th>
+                    <th>上限</th>
+                    <th>機台</th>
+                    <th>參數說明</th>
+                    <th>量測輸入</th>
+                    <th>結果</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Surface Tension-初</td>
+                    <td>mN/m</td>
+                    <td>39.0</td>
+                    <td>91.6</td>
+                    <td>Q47-1</td>
+                    <td>Surface Tension-初</td>
+                    <td>
+                        <input type="number" class="form-control form-control-sm" value="40">
+                    </td>
+                    <td class="text-success fw-bold">OK</td>
+                </tr>
+                <tr>
+                    <td>Surface Tension-中</td>
+                    <td>mN/m</td>
+                    <td>39.0</td>
+                    <td>91.6</td>
+                    <td>Q47-1</td>
+                    <td>Surface Tension-中</td>
+                    <td>
+                        <input type="number" class="form-control form-control-sm" value="41">
+                    </td>
+                    <td class="text-success fw-bold">OK</td>
+                </tr>
+                <tr>
+                    <td>Surface Tension-後</td>
+                    <td>mN/m</td>
+                    <td>39.0</td>
+                    <td>91.6</td>
+                    <td>Q47-1</td>
+                    <td>Surface Tension-後</td>
+                    <td>
+                        <input type="number" class="form-control form-control-sm" value="42">
+                    </td>
+                    <td class="text-success fw-bold">OK</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const inputs = document.querySelectorAll('input[type="number"]');
+            inputs.forEach(input => {
+                input.addEventListener('change', function() {
+                    const value = parseFloat(this.value);
+                    const row = this.closest('tr');
+                    const lowerLimit = parseFloat(row.querySelector('td:nth-child(3)').textContent);
+                    const upperLimit = parseFloat(row.querySelector('td:nth-child(4)').textContent);
+                    const resultCell = row.querySelector('td:last-child');
+
+                    if (value >= lowerLimit && value <= upperLimit) {
+                        resultCell.textContent = 'OK';
+                        resultCell.className = 'text-success fw-bold';
+                    } else {
+                        resultCell.textContent = 'NG';
+                        resultCell.className = 'text-danger fw-bold';
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>

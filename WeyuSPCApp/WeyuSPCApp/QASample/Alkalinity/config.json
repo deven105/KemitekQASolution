@@ -1,0 +1,8 @@
+﻿{
+  "EquipmentName": "Q28-1",
+  "FileFormat": "Excel",
+  "DataParseType": "Alkalinity",
+  "IsMultiFile": false,
+  "IsMatel": false,
+  "SPCGroupName": "JSR-OQC(Analysis)"
+}

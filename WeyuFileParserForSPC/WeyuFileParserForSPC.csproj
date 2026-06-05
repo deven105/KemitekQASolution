@@ -1,0 +1,203 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{232B3590-C368-4C18-A858-D11D0EFB71F5}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>WeyuFileParserForSPC</RootNamespace>
+    <AssemblyName>WeyuFileParserForSPC</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <Deterministic>true</Deterministic>
+    <SccProjectName>SAK</SccProjectName>
+    <SccLocalPath>SAK</SccLocalPath>
+    <SccAuxPath>SAK</SccAuxPath>
+    <SccProvider>SAK</SccProvider>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="BouncyCastle.Cryptography, Version=2.0.0.0, Culture=neutral, PublicKeyToken=072edcf4a5328938, processorArchitecture=MSIL">
+      <HintPath>..\packages\BouncyCastle.Cryptography.2.6.2\lib\net461\BouncyCastle.Cryptography.dll</HintPath>
+    </Reference>
+    <Reference Include="itextsharp, Version=5.5.13.4, Culture=neutral, PublicKeyToken=8354ae6d2174ddca, processorArchitecture=MSIL">
+      <HintPath>..\packages\iTextSharp.5.5.13.4\lib\net461\itextsharp.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Office.Interop.Excel, Version=15.0.0.0, Culture=neutral, PublicKeyToken=71e9bce111e9429c, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Office.Interop.Excel.15.0.4795.1001\lib\net20\Microsoft.Office.Interop.Excel.dll</HintPath>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </Reference>
+    <Reference Include="MiDCalculateNet">
+      <HintPath>..\reference\MiDCalculateNet.DLL</HintPath>
+    </Reference>
+    <Reference Include="MiD_MDCAPI">
+      <HintPath>..\reference\MiD_MDCAPI.DLL</HintPath>
+    </Reference>
+    <Reference Include="Newtonsoft.Json, Version=13.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
+      <HintPath>..\packages\Newtonsoft.Json.13.0.3\lib\net45\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="PresentationCore" />
+    <Reference Include="PresentationFramework" />
+    <Reference Include="ReachFramework" />
+    <Reference Include="System" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Printing" />
+    <Reference Include="System.Transactions" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Xml" />
+    <Reference Include="WindowsBase" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="ConductivityCategory.cs" />
+    <Compile Include="FileProcessingManager.cs" />
+    <Compile Include="IUnitCategory.cs" />
+    <Compile Include="LengthCategory.cs" />
+    <Compile Include="MattermostNotifier.cs" />
+    <Compile Include="Parsers\AGCMap%28Excel%29\ParseMapAGCCsv.cs" />
+    <Compile Include="Parsers\Alkalinity%28Excel%29\ParseAlkalinityExcel.cs" />
+    <Compile Include="Parsers\COMP.B%28Excel%29\ParseCompBAGCExcel.cs" />
+    <Compile Include="Parsers\CPS%28Excel%29\ParseCPSExcel.cs" />
+    <Compile Include="FileParseService.Partial.cs" />
+    <Compile Include="FileParseService.cs" />
+    <Compile Include="IDocParseType.cs" />
+    <Compile Include="ParseRowData.cs" />
+    <Compile Include="ImpersonationHelper.cs" />
+    <Compile Include="LogDetail.cs" />
+    <Compile Include="LogEntry.cs" />
+    <Compile Include="Parsers\HPLC For OQC%28Excel%29\ParseHPLCAGCText.cs" />
+    <Compile Include="Parsers\HPLC For OQC%28Excel%29\ParseHPLCExcel.cs" />
+    <Compile Include="Parsers\Metal%28Excel%29\ParseMetalAGCExcel.cs" />
+    <Compile Include="Parsers\Metal%28Excel%29\ParseMetalExcel.cs" />
+    <Compile Include="Parsers\Particle%28Laser%29\ParseParticleLaserPDF.cs" />
+    <Compile Include="Parsers\Particle%28Laser%29\LaserDataCorrection.cs" />
+    <Compile Include="Parsers\Particle%28XPS_PDF%29\PDF\ParseParticleAGCPDF.cs" />
+    <Compile Include="Parsers\Particle%28XPS_PDF%29\PDF\ParseParticlePDF.cs" />
+    <Compile Include="Parsers\Particle%28XPS_PDF%29\XPS\ParseParticleAGCXPS.cs" />
+    <Compile Include="Parsers\Particle%28XPS_PDF%29\XPS\ParseParticleXPS.cs" />
+    <Compile Include="Parsers\Particle%28XPS_PDF%29\XPS\AccusizerDataCorrection.cs" />
+    <Compile Include="Parsers\Particle_Nano%28XPS%29\AccusizerNanoDataCorrection.cs" />
+    <Compile Include="Parsers\Particle_Nano%28XPS%29\ParseParticle_NanoAGCPDF.cs" />
+    <Compile Include="Parsers\Particle_Nano%28XPS%29\ParseParticle_NanoPDF.cs" />
+    <Compile Include="Parsers\Particle_Nano%28XPS%29\ParseParticle_NanoXPS.cs" />
+    <Compile Include="Parsers\SPC%28Excel%29\ParseSPC_Excel.cs" />
+    <Compile Include="Parsers\SPCPDF\DelegateDS01.cs" />
+    <Compile Include="Parsers\SPCPDF\FileModel.cs" />
+    <Compile Include="Parsers\SPCPDF\ReadPDF.cs" />
+    <Compile Include="Parsers\SPCPDF\ZZ_JSR_SPC_FILENAME_CTRL_INFODAL.cs" />
+    <Compile Include="Parsers\SPCPDF\ZZ_JSR_SPC_FILENAME_CTRL_INFOModel.cs" />
+    <Compile Include="Parsers\TOC%28Excel%29\ParseTOCExcel.cs" />
+    <Compile Include="Parsers\ViscosityDensity%28Excel%29\ParseViscosityDensityExcel.cs" />
+    <Compile Include="Parsers\Viscosity%28Excel%29\ParseViscosityExcelMutipleLot.cs" />
+    <Compile Include="Parsers\Zeta%28Excel%29\ParseZetaAGCExcel.cs" />
+    <Compile Include="Parsers\Zeta%28Excel%29\ZetaDataCorrection.cs" />
+    <Compile Include="Parsers\Zeta_ELSZ_2000%28PDF%29\ParseZeta_ELSZ_2000PDF.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="SpcMappings.cs" />
+    <Compile Include="SpcUploader.cs" />
+    <Compile Include="SpcWorker.cs" />
+    <Compile Include="Parsers\Surface Tension%28Excel%29\ParseSurface_TensionExcel.cs" />
+    <Compile Include="Parsers\SZ%28Excel%29\ParseSZExcel.cs" />
+    <Compile Include="Parsers\Viscosity%28Excel%29\ParseViscosityExcel.cs" />
+    <Compile Include="Parsers\Zeta%28Excel%29\ParseZetaExcel.cs" />
+    <Compile Include="UnitAliasAttribute.cs" />
+    <Compile Include="UnitConversionService.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Parsers\COMP.B%28Excel%29\README.md" />
+    <None Include="Parsers\Particle_Nano%28XPS%29\AccusizerNanoDataCorrectionConfig.json" />
+    <None Include="app.config" />
+    <None Include="log4net.config">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Include="packages.config" />
+    <None Include="Parsers\Particle%28Laser%29\LaserDataCorrectionConfig.json" />
+    <None Include="Parsers\Particle%28XPS_PDF%29\XPS\AccusizerDataCorrectionConfig.json" />
+    <None Include="QASample\Alkalinity\3C231K.xls" />
+    <None Include="QASample\Alkalinity\407K9058.xls" />
+    <None Include="QASample\Alkalinity\config.json" />
+    <None Include="QASample\Alkalinity\說明.xlsx" />
+    <None Include="QASample\COMP.B%28Excel%29\COMP.B%28AGC%29 - SAMPLE.xlsx" />
+    <None Include="QASample\COMP.B%28Excel%29\COMP.B%28AGC%29.xlsx" />
+    <None Include="QASample\COMP.B%28Excel%29\config.json" />
+    <None Include="QASample\CPS\4K301BE.xlsx" />
+    <None Include="QASample\CPS\config.json" />
+    <None Include="QASample\CPS\說明.xlsx" />
+    <None Include="QASample\HPLC %28 For OQC%29\config.json" />
+    <None Include="QASample\HPLC %28 For OQC%29\HPLC dataまとめシート20250103.xlsx" />
+    <None Include="QASample\Metal\CMS-WG25 Product-Analytic Results-NEW%28QC tool 測試用%29.xlsx" />
+    <None Include="QASample\Metal\config.json" />
+    <None Include="QASample\Particle%28XPS_PDF%29\5A231BC-F\config.json" />
+    <None Include="QASample\Particle%28XPS_PDF%29\5A299Z-I\config.json" />
+    <None Include="QASample\Particle_Nano%28XPS%29\5A253Z-I\config.json" />
+    <None Include="QASample\Particle_Nano%28XPS%29\5C201BP-I\config.json" />
+    <None Include="QASample\Surface Tension\5A021BQ-M.xlsx" />
+    <None Include="QASample\Surface Tension\config.json" />
+    <None Include="QASample\Surface Tension\說明.xlsx" />
+    <None Include="QASample\SZ\4M101BC.xlsx" />
+    <None Include="QASample\SZ\config.json" />
+    <None Include="QASample\SZ\說明.xlsx" />
+    <None Include="QASample\TOC\config.json" />
+    <None Include="QASample\TOC\TOC 巨集_rev.2.xlsm" />
+    <None Include="QASample\TOC\多批整理.xlsx" />
+    <None Include="QASample\TOC\說明.xlsx" />
+    <None Include="QASample\Zeta\3A119Z.xls" />
+    <None Include="QASample\Zeta\config.json" />
+    <None Include="QASample\Zeta\說明.xlsx" />
+    <None Include="Parsers\Zeta%28Excel%29\ZetaDataCorrectionConfig.json" />
+    <None Include="QASample\Zeta_ELSZ-2000\4G251AW%28Q45-3%29.pdf" />
+    <None Include="QASample\Zeta_ELSZ-2000\4G251AW.xlsx" />
+    <None Include="QASample\Zeta_ELSZ-2000\config.json" />
+    <None Include="QASample\Zeta_ELSZ-2000\說明.xlsx" />
+    <None Include="QASample\Viscosity%28Excel%29\5A021BC.xls" />
+    <None Include="QASample\Viscosity%28Excel%29\config.json" />
+    <None Include="QASample\Viscosity%28Excel%29\說明.xlsx" />
+    <None Include="QASample\Particle_Nano%28XPS%29\5A253Z-I\5A253Z-I-1 %28Q27-4 n1%29.xps" />
+    <None Include="QASample\Particle_Nano%28XPS%29\5A253Z-I\5A253Z-I-2 %28Q27-4 n2%29.xps" />
+    <None Include="QASample\Particle_Nano%28XPS%29\8G251AE.xls" />
+    <None Include="QASample\Particle_Nano%28XPS%29\5C201BP-I\CMS-WG34 5C201BP-I-1 %28Q27-6 n1%29.oxps" />
+    <None Include="QASample\Particle_Nano%28XPS%29\5C201BP-I\CMS-WG34 5C201BP-I-2 %28Q27-6 n2%29.oxps" />
+    <None Include="QASample\Particle_Nano%28XPS%29\說明.xlsx" />
+    <None Include="QASample\Particle%28XPS_PDF%29\780APS.xlsx" />
+    <None Include="QASample\Particle%28XPS_PDF%29\5A231BC-F\5A231BC-F.1 %28Q27-1 n2%29.pdf" />
+    <None Include="QASample\Particle%28XPS_PDF%29\5A231BC-F\5A231BC-F.2 %28Q27-1 n1%29.pdf" />
+    <None Include="QASample\Particle%28XPS_PDF%29\5A299Z-I\5A299Z-I.1 %28Q27-2 n1%29.xps" />
+    <None Include="QASample\Particle%28XPS_PDF%29\5A299Z-I\5A299Z-I.2 %28Q27-2 n2%29.xps" />
+    <None Include="QASample\Particle%28XPS_PDF%29\SB03.2%28Q27-1_27-2%29%29.xps" />
+    <None Include="QASample\Particle%28XPS_PDF%29\檔案擷取測試檔250409.xlsx" />
+    <None Include="QASample\Particle%28XPS_PDF%29\說明.xlsx" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="log4netconfig.xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\WeyuModels\WeyuCore_H5.csproj">
+      <Project>{a14d7aa3-f369-4387-a38a-0bc227fbd1f5}</Project>
+      <Name>WeyuCore_H5</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup />
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

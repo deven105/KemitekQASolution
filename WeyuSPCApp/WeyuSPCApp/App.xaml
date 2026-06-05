@@ -1,0 +1,17 @@
+﻿<Application x:Class="WeyuSPCApp.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:local="clr-namespace:WeyuSPCApp">
+    <Application.Resources>
+        <ResourceDictionary>
+            <!-- 資源轉換器 -->
+            <local:BoolToColorConverter x:Key="BoolToColorConverter"/>
+            <local:RunningStatusConverter x:Key="RunningStatusConverter"/>
+            <local:BoolToVisibilityConverter x:Key="BoolToVisibilityConverter"/>
+            <local:LogTypeToColorConverter x:Key="LogTypeToColorConverter"/>
+
+            <ResourceDictionary.MergedDictionaries>
+                <ResourceDictionary Source="Resources/TrayIcon.xaml"/>
+            </ResourceDictionary.MergedDictionaries>
+        </ResourceDictionary>
+    </Application.Resources>
+</Application>

@@ -1,0 +1,603 @@
+﻿/* QualityData.css - 自定義樣式表 */
+
+:root {
+    --primary-color: #2c3e50;
+    --secondary-color: #3498db;
+    --success-color: #2ecc71;
+    --danger-color: #e74c3c;
+    --warning-color: #f39c12;
+    --light-color: #ecf0f1;
+    --dark-color: #34495e;
+}
+
+body {
+    background-color: var(--light-color);
+    font-family: "Segoe UI", "Microsoft JhengHei", sans-serif;
+    color: var(--dark-color);
+    line-height: 1.6;
+    padding-bottom: 2rem;
+}
+
+.card {
+    border-radius: 10px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+    border: none;
+    margin-bottom: 1.5rem;
+}
+
+.card-header {
+    border-top-left-radius: 10px !important;
+    border-top-right-radius: 10px !important;
+    padding: 1rem 1.5rem;
+    border-bottom: 2px solid rgba(0, 0, 0, 0.125);
+}
+
+.main-header {
+    background: linear-gradient(to right, var(--primary-color), var(--secondary-color));
+    color: white;
+    font-weight: bold;
+    font-size: 1.25rem;
+    padding: 1rem 1.5rem;
+}
+
+.header-tag {
+    background-color: var(--warning-color);
+    color: white;
+    padding: 3px 10px;
+    border-radius: 15px;
+    font-size: 0.8rem;
+    margin-left: 10px;
+    vertical-align: middle;
+}
+
+    .user-info {
+        font-size: 0.95rem;
+        color: #333;
+    }
+
+    .user-info i {
+        color: #007bff;
+    }
+
+.ui-widget-header {
+    background: var(--light-color);
+    border: none;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.125);
+    padding: 0.5rem 0 0 0;
+}
+
+.ui-tabs .ui-tabs-nav {
+    padding: 0;
+    margin-bottom: 0;
+}
+
+.ui-tabs .ui-tabs-panel {
+    padding: 1.25rem 0.25rem;
+    border: 1px solid #ddd;
+    border-top: none;
+    border-radius: 0 0 5px 5px;
+}
+
+.ui-tabs .ui-tabs-nav li.ui-tabs-active {
+    background-color: white;
+}
+
+    .ui-tabs .ui-tabs-nav li.ui-tabs-active a {
+        color: var(--primary-color);
+        font-weight: bold;
+    }
+
+.ui-tabs .ui-tabs-nav .ui-tabs-anchor {
+    padding: 0.75rem 1.25rem;
+    outline: none;
+    text-decoration: none;
+    color: var(--dark-color);
+}
+
+.ui-tabs .ui-tabs-nav li {
+    border-radius: 5px 5px 0 0;
+    margin: 0 3px 0 0;
+}
+
+.form-section {
+    background-color: white;
+   
+    border-radius: 5px;
+    margin-bottom: 1.5rem;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.section-title {
+    border-bottom: 2px solid var(--secondary-color);
+    padding-bottom: 0.5rem;
+    margin-bottom: 1.25rem;
+    color: var(--primary-color);
+    font-weight: 600;
+}
+
+.form-control, .form-select {
+    border-radius: 5px;
+    padding: 0.5rem 0.75rem;
+    border: 1px solid #ced4da;
+    transition: border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
+}
+
+    .form-control:focus, .form-select:focus {
+        border-color: var(--secondary-color);
+        box-shadow: 0 0 0 0.25rem rgba(52, 152, 219, 0.25);
+    }
+
+.input-group-text {
+    background-color: var(--light-color);
+    border: 1px solid #ced4da;
+    color: var(--dark-color);
+}
+
+.required-field .input-group-text:first-child::after {
+    content: "*";
+    color: var(--danger-color);
+    margin-left: 3px;
+}
+
+.spc-section {
+    background-color: #e8f4fd;
+    border: 1px solid #b6d9f5;
+    border-radius: 5px;
+    padding: 1rem;
+}
+
+.spc-title {
+    color: var(--secondary-color);
+    font-weight: bold;
+    margin-bottom: 0.75rem;
+}
+
+.btn {
+    border-radius: 5px;
+    padding: 0.5rem 1.25rem;
+    font-weight: 500;
+    transition: all 0.2s ease;
+}
+
+.btn-primary {
+    background-color: var(--secondary-color);
+    border-color: var(--secondary-color);
+}
+
+    .btn-primary:hover {
+        background-color: #2980b9;
+        border-color: #2980b9;
+    }
+
+.btn-success {
+    background-color: var(--success-color);
+    border-color: var(--success-color);
+}
+
+    .btn-success:hover {
+        background-color: #27ae60;
+        border-color: #27ae60;
+    }
+
+.btn-danger {
+    background-color: var(--danger-color);
+    border-color: var(--danger-color);
+}
+
+    .btn-danger:hover {
+        background-color: #c0392b;
+        border-color: #c0392b;
+    }
+
+.btn-secondary {
+    background-color: #95a5a6;
+    border-color: #95a5a6;
+}
+
+    .btn-secondary:hover {
+        background-color: #7f8c8d;
+        border-color: #7f8c8d;
+    }
+
+.btn-action {
+    min-width: 120px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.btn-icon {
+    margin-right: 5px;
+}
+
+.status-badge {
+    padding: 0.4rem 0.75rem;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    display: inline-block;
+}
+
+.status-waiting {
+    background-color: #fef9e7;
+    color: var(--warning-color);
+    border: 1px solid var(--warning-color);
+}
+
+.status-complete {
+    background-color: #eafaf1;
+    color: var(--success-color);
+    border: 1px solid var(--success-color);
+}
+
+.status-error {
+    background-color: #fdedec;
+    color: var(--danger-color);
+    border: 1px solid var(--danger-color);
+}
+
+.dataTables_wrapper .dataTables_length,
+.dataTables_wrapper .dataTables_filter,
+.dataTables_wrapper .dataTables_info,
+.dataTables_wrapper .dataTables_processing,
+.dataTables_wrapper .dataTables_paginate {
+    color: var(--dark-color);
+    margin-bottom: 0.5rem;
+}
+
+table.dataTable {
+    border-collapse: collapse !important;
+}
+
+    table.dataTable thead th {
+        background-color: #f8f9fa;
+        border-bottom: 2px solid #dee2e6;
+        font-weight: 600;
+    }
+
+    table.dataTable tbody tr:nth-of-type(odd) {
+        background-color: rgba(0, 0, 0, 0.02);
+    }
+
+    table.dataTable tbody tr:hover {
+        background-color: rgba(0, 0, 0, 0.04);
+    }
+
+.result-ok {
+    color: var(--success-color);
+    font-weight: bold;
+}
+
+.result-ng {
+    color: var(--danger-color);
+    font-weight: bold;
+}
+
+.loader {
+    border: 5px solid #f3f3f3;
+    border-top: 5px solid var(--secondary-color);
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    animation: spin 1s linear infinite;
+    margin: auto;
+}
+
+@keyframes spin {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(255, 255, 255, 0.8);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 9999;
+    flex-direction: column;
+}
+
+.overlay-message {
+    margin-top: 15px;
+    font-weight: bold;
+    color: var(--secondary-color);
+}
+
+.badge {
+    padding: 0.4rem 0.6rem;
+    border-radius: 20px;
+    font-weight: 500;
+    font-size: 0.75rem;
+}
+
+.text-badge {
+    display: inline-block;
+    padding: 0.25rem 0.6rem;
+    border-radius: 20px;
+    font-size: 0.875rem;
+    font-weight: 500;
+    line-height: 1;
+}
+
+.bg-available {
+    background-color: #eafaf1;
+    color: var(--success-color);
+    border: 1px solid var(--success-color);
+}
+
+.bg-inuse {
+    background-color: #f4f6f7;
+    color: #7f8c8d;
+    border: 1px solid #95a5a6;
+}
+
+.bg-maintenance {
+    background-color: #fef9e7;
+    color: var(--warning-color);
+    border: 1px solid var(--warning-color);
+}
+
+.main-container {
+    max-width: 95% !important;
+    width: 95% !important;
+}
+
+/* 響應式調整 */
+@media (max-width: 767.98px) {
+    .btn-action {
+        min-width: 100px;
+        padding: 0.5rem 1rem;
+        font-size: 0.9rem;
+    }
+
+    .header-tag {
+        display: block;
+        margin-top: 0.5rem;
+        margin-left: 0;
+        max-width: fit-content;
+    }
+
+    .form-section {
+        padding: 1rem;
+    }
+
+    .status-badge {
+        padding: 0.3rem 0.6rem;
+        font-size: 0.8rem;
+    }
+
+    .ui-tabs .ui-tabs-nav .ui-tabs-anchor {
+        padding: 0.5rem 0.75rem;
+        font-size: 0.9rem;
+    }
+}
+
+
+@media (min-width: 1400px) {
+    .main-container {
+        max-width: 1600px !important;
+    }
+}
+
+@media (min-width: 1200px) {
+    .main-container {
+        max-width: 1400px !important;
+    }
+}
+
+/* 列印樣式 */
+@media print {
+    .btn, .overlay, .ui-tabs-nav, .alert, .dataTables_filter,
+    .dataTables_length, .dataTables_paginate, .dataTables_info {
+        display: none !important;
+    }
+
+    .card {
+        box-shadow: none;
+        border: 1px solid #ddd;
+    }
+
+    .ui-tabs .ui-tabs-panel {
+        display: block !important;
+        opacity: 1 !important;
+        page-break-inside: avoid;
+        break-inside: avoid;
+    }
+
+    .table {
+        border-collapse: collapse !important;
+        width: 100% !important;
+    }
+
+        .table th, .table td {
+            background-color: white !important;
+            border: 1px solid #ddd !important;
+        }
+
+    body {
+        background-color: white;
+    }
+
+    .main-header {
+        color: black !important;
+        background: none !important;
+        border-bottom: 2px solid black;
+    }
+}
+
+/* 自定義表單元素樣式 */
+select.form-select:disabled, input.form-control:disabled, input.form-control[readonly] {
+    background-color: #f8f9fa;
+    cursor: not-allowed;
+}
+
+/* 增加表格資料列懸停效果 */
+.table-hover tbody tr:hover {
+    background-color: rgba(52, 152, 219, 0.1) !important;
+}
+
+/* 為必填欄位添加視覺提示 */
+.required-field .form-control, .required-field .form-select {
+    border-left: 3px solid var(--danger-color);
+}
+
+/* 提高 Toast 通知的可見性 */
+.toast-success {
+    background-color: var(--success-color) !important;
+}
+
+.toast-error {
+    background-color: var(--danger-color) !important;
+}
+
+.toast-warning {
+    background-color: var(--warning-color) !important;
+}
+
+.toast-info {
+    background-color: var(--secondary-color) !important;
+}
+
+/* DataTables 自定義樣式 */
+.dataTables_wrapper .dataTables_paginate .paginate_button.current,
+.dataTables_wrapper .dataTables_paginate .paginate_button.current:hover {
+    background: var(--secondary-color) !important;
+    color: white !important;
+    border-color: var(--secondary-color) !important;
+}
+
+.dataTables_wrapper .dataTables_paginate .paginate_button:hover {
+    background: #e3f2fd !important;
+    color: var(--secondary-color) !important;
+    border-color: #e3f2fd !important;
+}
+
+/* 增強表單焦點效果 */
+.form-control:focus, .form-select:focus {
+    border-color: var(--secondary-color);
+    box-shadow: 0 0 0 0.25rem rgba(52, 152, 219, 0.25);
+}
+
+/* 改進複選框樣式 */
+input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    cursor: pointer;
+}
+
+    /* 禁用複選框樣式 */
+    input[type="checkbox"]:disabled {
+        opacity: 0.6;
+        cursor: not-allowed;
+    }
+
+/* 添加表格分頁器底部間距 */
+.dataTables_paginate {
+    margin-top: 10px !important;
+}
+
+/* 增強 Alert 訊息樣式 */
+.alert {
+    border-radius: 8px;
+    border-left-width: 4px;
+}
+
+.alert-info {
+    border-left-color: var(--secondary-color);
+    background-color: #e3f2fd;
+}
+
+/* 禁用選項卡樣式 */
+.ui-tabs .ui-tabs-nav li.ui-state-disabled a {
+    color: #ccc;
+    cursor: not-allowed;
+}
+
+.ui-tabs .ui-tabs-nav li.ui-state-disabled {
+    opacity: 0.6;
+}
+
+/* 表格單元格內容垂直居中 */
+.table td {
+    vertical-align: middle;
+}
+
+/* 列印後導出按鈕 */
+.export-buttons {
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.export-buttons .btn {
+    margin-right: 5px;
+    font-size: 0.875rem;
+}
+.text-badge {
+    display: inline-block;
+    padding: 6px 12px;
+    margin: 4px;
+    font-weight: bold;
+    border-radius: 6px;
+    font-size: 1rem;
+    color: white;
+}
+
+.badge-selected {
+    background-color: #007bff; /* 藍色 */
+}
+
+.badge-required {
+    background-color: #dc3545; /* 紅色 */
+}
+
+.badge-avg {
+    background-color: #28a745; /* 綠色 */
+}
+
+.badge-range {
+    background-color: #ffc107; /* 黃色 */
+    color: black;
+}
+
+.badge-rds {
+    background-color: #6f42c1; /* 紫色 */
+}
+.badge-lcl {
+    background-color: #fd7e14; /* 橙色 */
+}
+
+.badge-ucl {
+    background-color: #20c997; /* 青色 */
+}
+
+.manual-input-section {
+    border-left: 4px solid #17a2b8;
+}
+
+    .manual-input-section .card-header {
+        background: linear-gradient(45deg, #17a2b8, #20c997) !important;
+    }
+
+    .manual-input-section .form-control:focus {
+        border-color: #17a2b8;
+        box-shadow: 0 0 0 0.25rem rgba(23, 162, 184, 0.25);
+    }
+
+    .manual-input-section .btn-success {
+        background: linear-gradient(45deg, #28a745, #20c997);
+        border: none;
+    }
+
+        .manual-input-section .btn-success:hover {
+            background: linear-gradient(45deg, #218838, #1e7e34);
+            transform: translateY(-1px);
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }

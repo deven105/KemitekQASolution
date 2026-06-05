@@ -1,0 +1,11 @@
+{
+  "EquipmentName": "COMP.B_AGC",
+  "FileFormat": "Excel",
+  "DataParseType": "COMPB",
+  "SPCGroupName": "AGC-OQC(Analysis)",
+  "IsMultiFile": false,
+  "IsMatel": false,
+  "IsHPLC": false,
+  "IsAdj": false,
+  "IsFill": false
+}

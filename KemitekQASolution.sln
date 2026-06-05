@@ -1,0 +1,93 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35728.132
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "KemitekQAWeb", "KemitekQASolution\KemitekQAWeb.csproj", "{AE42B5B5-FF6A-4A37-8CED-570FF85F841F}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Reference", "Reference", "{5022662D-EFE7-4EA9-A79A-95125769258C}"
+	ProjectSection(SolutionItems) = preProject
+		reference\itextsharp.dll = reference\itextsharp.dll
+		reference\log4net.dll = reference\log4net.dll
+		reference\MiDCalculateNet.DLL = reference\MiDCalculateNet.DLL
+		reference\MiD_MDCAPI.DLL = reference\MiD_MDCAPI.DLL
+		reference\NPOI.dll = reference\NPOI.dll
+		reference\System.Web.Helpers.dll = reference\System.Web.Helpers.dll
+		reference\WeYuBAS.dll = reference\WeYuBAS.dll
+		reference\WeYuDB.dll = reference\WeYuDB.dll
+		reference\WeYuFunctionLibrary.dll = reference\WeYuFunctionLibrary.dll
+		reference\Z.ExtensionMethods.dll = reference\Z.ExtensionMethods.dll
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NiceLabelWPFClient", "NiceLabelWPFClient\NiceLabelWPFClient.csproj", "{60216AC5-2D6A-4583-B617-8F2EF351E700}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WeyuCore_H5", "WeyuModels\WeyuCore_H5.csproj", "{A14D7AA3-F369-4387-A38A-0BC227FBD1F5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WeyuSPCApp", "WeyuSPCApp\WeyuSPCApp\WeyuSPCApp.csproj", "{68060219-EBDE-49DB-9B45-3B4B33332D91}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WeyuFileParserForSPC", "WeyuFileParserForSPC\WeyuFileParserForSPC.csproj", "{232B3590-C368-4C18-A858-D11D0EFB71F5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WeyuDbCoreAPI", "WeyuDbCoreAPI\WeyuDbCoreAPI.csproj", "{3A8CDBC9-D189-4363-A5CE-797533683F60}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{AE42B5B5-FF6A-4A37-8CED-570FF85F841F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AE42B5B5-FF6A-4A37-8CED-570FF85F841F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AE42B5B5-FF6A-4A37-8CED-570FF85F841F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AE42B5B5-FF6A-4A37-8CED-570FF85F841F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{60216AC5-2D6A-4583-B617-8F2EF351E700}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{60216AC5-2D6A-4583-B617-8F2EF351E700}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{60216AC5-2D6A-4583-B617-8F2EF351E700}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{60216AC5-2D6A-4583-B617-8F2EF351E700}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A14D7AA3-F369-4387-A38A-0BC227FBD1F5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A14D7AA3-F369-4387-A38A-0BC227FBD1F5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A14D7AA3-F369-4387-A38A-0BC227FBD1F5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A14D7AA3-F369-4387-A38A-0BC227FBD1F5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{68060219-EBDE-49DB-9B45-3B4B33332D91}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{68060219-EBDE-49DB-9B45-3B4B33332D91}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{68060219-EBDE-49DB-9B45-3B4B33332D91}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{68060219-EBDE-49DB-9B45-3B4B33332D91}.Release|Any CPU.Build.0 = Release|Any CPU
+		{232B3590-C368-4C18-A858-D11D0EFB71F5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{232B3590-C368-4C18-A858-D11D0EFB71F5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{232B3590-C368-4C18-A858-D11D0EFB71F5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{232B3590-C368-4C18-A858-D11D0EFB71F5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3A8CDBC9-D189-4363-A5CE-797533683F60}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3A8CDBC9-D189-4363-A5CE-797533683F60}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3A8CDBC9-D189-4363-A5CE-797533683F60}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3A8CDBC9-D189-4363-A5CE-797533683F60}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {49A8EBE3-72FD-4DB4-9D49-4A3EE17F86D9}
+	EndGlobalSection
+	GlobalSection(TeamFoundationVersionControl) = preSolution
+		SccNumberOfProjects = 7
+		SccEnterpriseProvider = {4CA58AB2-18FA-4F8D-95D4-32DDF27D184C}
+		SccTeamFoundationServer = https://weyutechtfs.visualstudio.com/
+		SccLocalPath0 = .
+		SccProjectUniqueName1 = NiceLabelWPFClient\\NiceLabelWPFClient.csproj
+		SccProjectName1 = NiceLabelWPFClient
+		SccLocalPath1 = NiceLabelWPFClient
+		SccProjectUniqueName2 = WeyuModels\\WeyuCore_H5.csproj
+		SccProjectName2 = WeyuModels
+		SccLocalPath2 = WeyuModels
+		SccProjectUniqueName3 = WeyuSPCApp\\WeyuSPCApp\\WeyuSPCApp.csproj
+		SccProjectName3 = WeyuSPCApp/WeyuSPCApp
+		SccLocalPath3 = WeyuSPCApp\\WeyuSPCApp
+		SccProjectUniqueName4 = WeyuFileParserForSPC\\WeyuFileParserForSPC.csproj
+		SccProjectName4 = WeyuFileParserForSPC
+		SccLocalPath4 = WeyuFileParserForSPC
+		SccProjectUniqueName5 = KemitekQASolution\\KemitekQAWeb.csproj
+		SccProjectName5 = KemitekQASolution
+		SccLocalPath5 = KemitekQASolution
+		SccProjectUniqueName6 = WeyuDbCoreAPI\\WeyuDbCoreAPI.csproj
+		SccProjectName6 = WeyuDbCoreAPI
+		SccLocalPath6 = WeyuDbCoreAPI
+	EndGlobalSection
+EndGlobal

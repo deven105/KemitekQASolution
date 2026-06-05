@@ -1,0 +1,279 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{68060219-EBDE-49DB-9B45-3B4B33332D91}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>WeyuSPCApp</RootNamespace>
+    <AssemblyName>WeyuSPCApp</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <ProjectTypeGuids>{60dc8134-eba5-43b8-bcc9-bb4bc16c2548};{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}</ProjectTypeGuids>
+    <WarningLevel>4</WarningLevel>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+    <SccProjectName>SAK</SccProjectName>
+    <SccLocalPath>SAK</SccLocalPath>
+    <SccAuxPath>SAK</SccAuxPath>
+    <SccProvider>SAK</SccProvider>
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>true</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Hardcodet.NotifyIcon.Wpf, Version=2.0.0.0, Culture=neutral, PublicKeyToken=682384a853a08aad, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\Hardcodet.NotifyIcon.Wpf.2.0.1\lib\net472\Hardcodet.NotifyIcon.Wpf.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Bcl.AsyncInterfaces, Version=9.0.0.8, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\Microsoft.Bcl.AsyncInterfaces.9.0.8\lib\net462\Microsoft.Bcl.AsyncInterfaces.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Extensions.DependencyInjection, Version=9.0.0.8, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\Microsoft.Extensions.DependencyInjection.9.0.8\lib\net462\Microsoft.Extensions.DependencyInjection.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Extensions.DependencyInjection.Abstractions, Version=9.0.0.8, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\Microsoft.Extensions.DependencyInjection.Abstractions.9.0.8\lib\net462\Microsoft.Extensions.DependencyInjection.Abstractions.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Office.Interop.Excel, Version=15.0.0.0, Culture=neutral, PublicKeyToken=71e9bce111e9429c, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\Microsoft.Office.Interop.Excel.15.0.4795.1001\lib\net20\Microsoft.Office.Interop.Excel.dll</HintPath>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </Reference>
+    <Reference Include="Newtonsoft.Json, Version=13.0.1.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL" />
+    <Reference Include="Oracle.ManagedDataAccess, Version=4.122.23.1, Culture=neutral, PublicKeyToken=89b483f429c47342, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\Oracle.ManagedDataAccess.23.9.1\lib\net472\Oracle.ManagedDataAccess.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Buffers, Version=4.0.5.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\System.Buffers.4.6.1\lib\net462\System.Buffers.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Diagnostics.DiagnosticSource, Version=9.0.0.8, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\System.Diagnostics.DiagnosticSource.9.0.8\lib\net462\System.Diagnostics.DiagnosticSource.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Formats.Asn1, Version=9.0.0.8, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\System.Formats.Asn1.9.0.8\lib\net462\System.Formats.Asn1.dll</HintPath>
+    </Reference>
+    <Reference Include="System.IO.Pipelines, Version=9.0.0.8, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\System.IO.Pipelines.9.0.8\lib\net462\System.IO.Pipelines.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Memory, Version=4.0.5.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\System.Memory.4.6.3\lib\net462\System.Memory.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Numerics" />
+    <Reference Include="System.Numerics.Vectors, Version=4.1.6.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\System.Numerics.Vectors.4.6.1\lib\net462\System.Numerics.Vectors.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Runtime.CompilerServices.Unsafe, Version=6.0.3.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\System.Runtime.CompilerServices.Unsafe.6.1.2\lib\net462\System.Runtime.CompilerServices.Unsafe.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Text.Encodings.Web, Version=9.0.0.8, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\System.Text.Encodings.Web.9.0.8\lib\net462\System.Text.Encodings.Web.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Text.Json, Version=9.0.0.8, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\System.Text.Json.9.0.8\lib\net462\System.Text.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Threading.Tasks.Extensions, Version=4.2.4.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\System.Threading.Tasks.Extensions.4.6.3\lib\net462\System.Threading.Tasks.Extensions.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Xml" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Xaml">
+      <RequiredTargetFramework>4.0</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="WindowsBase" />
+    <Reference Include="PresentationCore" />
+    <Reference Include="PresentationFramework" />
+  </ItemGroup>
+  <ItemGroup>
+    <ApplicationDefinition Include="App.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </ApplicationDefinition>
+    <Compile Include="FileProcessInfoViewModel.cs" />
+    <Compile Include="InverseBooleanToVisibilityConverter .cs" />
+    <Compile Include="RelayCommand.cs" />
+    <Compile Include="TrayViewModel .cs" />
+    <Page Include="Resources\TrayIcon.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="MainWindow.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Compile Include="App.xaml.cs">
+      <DependentUpon>App.xaml</DependentUpon>
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="MainWindow.xaml.cs">
+      <DependentUpon>MainWindow.xaml</DependentUpon>
+      <SubType>Code</SubType>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Properties\AssemblyInfo.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <None Include="App.config" />
+    <None Include="App0.config" />
+    <None Include="Oracle.DataAccess.Common.Configuration.Section.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Oracle.ManagedDataAccess.Client.Configuration.Section.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="PartSPCSetting.json">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="SpcMapping.json">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="bin\Debug\QA\JSR- 試作%28Analysis%29 Metal\Q36-3\5B061AV.xlsx" />
+    <None Include="bin\Debug\QA\JSR- 試作%28Analysis%29 Metal\Q36-3\config.json" />
+    <None Include="bin\Debug\QA\JSR- 試作%28Analysis%29 Metal\Q36-5\5B061AV.xlsx" />
+    <None Include="bin\Debug\QA\JSR- 試作%28Analysis%29 Metal\Q36-5\config.json" />
+    <None Include="bin\Debug\QA\JSR- 試作%28Analysis%29\Q26-3\5B061AV.xls" />
+    <None Include="bin\Debug\QA\JSR- 試作%28Analysis%29\Q26-3\config.json" />
+    <None Include="bin\Debug\QA\JSR- 試作%28Analysis%29\Q27-1\5B061AV-F.1 %28Q27-1 n2%29.pdf" />
+    <None Include="bin\Debug\QA\JSR- 試作%28Analysis%29\Q27-1\5B061AV-F.2 %28Q27-1 n1%29.pdf" />
+    <None Include="bin\Debug\QA\JSR- 試作%28Analysis%29\Q27-1\config.json" />
+    <None Include="bin\Debug\QA\JSR- 試作%28Analysis%29\Q28-1\5B061AV.xls" />
+    <None Include="bin\Debug\QA\JSR- 試作%28Analysis%29\Q28-1\config.json" />
+    <None Include="bin\Debug\QA\JSR- 試作%28Analysis%29\Q45-3\5B061AV.pdf" />
+    <None Include="bin\Debug\QA\JSR- 試作%28Analysis%29\Q45-3\config.json" />
+    <None Include="bin\Debug\QA\JSR-OQC%28Analysis%29 Metal\Q36-3\5B061AV.xlsx" />
+    <None Include="bin\Debug\QA\JSR-OQC%28Analysis%29 Metal\Q36-3\config.json" />
+    <None Include="bin\Debug\QA\JSR-OQC%28Analysis%29 Metal\Q36-5\5B061AV.xlsx" />
+    <None Include="bin\Debug\QA\JSR-OQC%28Analysis%29 Metal\Q36-5\config.json" />
+    <None Include="bin\Debug\QA\JSR-OQC%28Analysis%29\Q26-3\5B061AV.xls" />
+    <None Include="bin\Debug\QA\JSR-OQC%28Analysis%29\Q26-3\config.json" />
+    <None Include="bin\Debug\QA\JSR-OQC%28Analysis%29\Q27-1\5B061AV-F.1 %28Q27-1 n2%29.pdf" />
+    <None Include="bin\Debug\QA\JSR-OQC%28Analysis%29\Q27-1\5B061AV-F.2 %28Q27-1 n1%29.pdf" />
+    <None Include="bin\Debug\QA\JSR-OQC%28Analysis%29\Q27-1\config.json" />
+    <None Include="bin\Debug\QA\JSR-OQC%28Analysis%29\Q28-1\5B061AV.xls" />
+    <None Include="bin\Debug\QA\JSR-OQC%28Analysis%29\Q28-1\config.json" />
+    <None Include="bin\Debug\QA\JSR-OQC%28Analysis%29\Q45-3\5B061AV.pdf" />
+    <None Include="bin\Debug\QA\JSR-OQC%28Analysis%29\Q45-3\config.json" />
+    <None Include="bin\Debug\QA\JSR-OQC%28HPLC%29\Q44-2\5B061AV.xlsx" />
+    <None Include="bin\Debug\QA\JSR-OQC%28HPLC%29\Q44-2\config.json" />
+    <None Include="bin\Debug\QA\JSR-OQC%28HPLC%29\Q44-3\5B061AV.xlsx" />
+    <None Include="bin\Debug\QA\JSR-OQC%28HPLC%29\Q44-3\config.json" />
+    <None Include="bin\Debug\QA\JSR-OQC%28HPLC%29\Q44-5\5B061AV.xlsx" />
+    <None Include="bin\Debug\QA\JSR-OQC%28HPLC%29\Q44-5\config.json" />
+    <None Include="bin\Debug\QA\JSR-OQC%28HPLC%29\Q44-6\5B061AV.xlsx" />
+    <None Include="bin\Debug\QA\JSR-OQC%28HPLC%29\Q44-6\config.json" />
+    <None Include="bin\Debug\QA\JSR洗槽水\Q27-1\5B061AV-F.1 %28Q27-1 n2%29.pdf" />
+    <None Include="bin\Debug\QA\JSR洗槽水\Q27-1\5B061AV-F.2 %28Q27-1 n1%29.pdf" />
+    <None Include="bin\Debug\QA\JSR洗槽水\Q27-1\config.json" />
+    <None Include="packages.config" />
+    <None Include="QASample\Alkalinity\3C231K.xls" />
+    <None Include="QASample\Alkalinity\407K9058.xls" />
+    <None Include="QASample\Alkalinity\config.json" />
+    <None Include="QASample\Alkalinity\說明.xlsx" />
+    <None Include="QASample\CPS\4K301BE.xlsx" />
+    <None Include="QASample\CPS\config.json" />
+    <None Include="QASample\CPS\說明.xlsx" />
+    <None Include="QASample\HPLC %28 For OQC%29\config.json" />
+    <None Include="QASample\HPLC %28 For OQC%29\HPLC dataまとめシート20250103.xlsx" />
+    <None Include="QASample\Metal\CMS-WG25 Product-Analytic Results-NEW%28QC tool 測試用%29.xlsx" />
+    <None Include="QASample\Metal\config.json" />
+    <None Include="QASample\Particle%28XPS_PDF%29\5A231BC-F\5A231BC-F.1 %28Q27-1 n2%29.pdf" />
+    <None Include="QASample\Particle%28XPS_PDF%29\5A231BC-F\5A231BC-F.2 %28Q27-1 n1%29.pdf" />
+    <None Include="QASample\Particle%28XPS_PDF%29\5A231BC-F\config.json" />
+    <None Include="QASample\Particle%28XPS_PDF%29\780APS.xlsx" />
+    <None Include="QASample\Particle%28XPS_PDF%29\SB03.2%28Q27-1_27-2%29%29.xps" />
+    <None Include="QASample\Particle%28XPS_PDF%29\5A299Z-I\5A299Z-I.1 %28Q27-2 n1%29.xps" />
+    <None Include="QASample\Particle%28XPS_PDF%29\5A299Z-I\5A299Z-I.2 %28Q27-2 n2%29.xps" />
+    <None Include="QASample\Particle%28XPS_PDF%29\5A299Z-I\config.json" />
+    <None Include="QASample\Particle%28XPS_PDF%29\檔案擷取測試檔250409.xlsx" />
+    <None Include="QASample\Particle%28XPS_PDF%29\說明.xlsx" />
+    <None Include="QASample\Particle_Nano%28XPS%29\5A253Z-I\5A253Z-I-1 %28Q27-4 n1%29.xps" />
+    <None Include="QASample\Particle_Nano%28XPS%29\5A253Z-I\5A253Z-I-2 %28Q27-4 n2%29.xps" />
+    <None Include="QASample\Particle_Nano%28XPS%29\5A253Z-I\config.json" />
+    <None Include="QASample\Particle_Nano%28XPS%29\5C201BP-I\CMS-WG34 5C201BP-I-1 %28Q27-6 n1%29.oxps" />
+    <None Include="QASample\Particle_Nano%28XPS%29\5C201BP-I\CMS-WG34 5C201BP-I-2 %28Q27-6 n2%29.oxps" />
+    <None Include="QASample\Particle_Nano%28XPS%29\5C201BP-I\config.json" />
+    <None Include="QASample\Particle_Nano%28XPS%29\8G251AE.xls" />
+    <None Include="QASample\Particle_Nano%28XPS%29\AnalyzerMultipliers.json" />
+    <None Include="QASample\Particle_Nano%28XPS%29\說明.xlsx" />
+    <None Include="QASample\Surface Tension\config.json" />
+    <None Include="QASample\SZ\config.json" />
+    <None Include="QASample\SZ\說明.xlsx" />
+    <None Include="QASample\Surface Tension\5A021BQ-M.xlsx" />
+    <None Include="QASample\Surface Tension\說明.xlsx" />
+    <None Include="QASample\SZ\4M101BC.xlsx" />
+    <None Include="QASample\TOC\config.json" />
+    <None Include="QASample\TOC\TOC 巨集_rev.2.xlsm" />
+    <None Include="QASample\TOC\多批整理.xlsx" />
+    <None Include="QASample\TOC\說明.xlsx" />
+    <None Include="QASample\Viscosity%28Excel%29\5A021BC.xls" />
+    <None Include="QASample\Viscosity%28Excel%29\config.json" />
+    <None Include="QASample\Viscosity%28Excel%29\說明.xlsx" />
+    <None Include="QASample\Zeta\3A119Z.xls" />
+    <None Include="QASample\Zeta\config.json" />
+    <None Include="QASample\Zeta\說明.xlsx" />
+    <None Include="QASample\Zeta_ELSZ-2000\4G251AW%28Q45-3%29.pdf" />
+    <None Include="QASample\Zeta_ELSZ-2000\4G251AW.pdf" />
+    <None Include="QASample\Zeta_ELSZ-2000\4G251AW.xlsx" />
+    <None Include="QASample\Zeta_ELSZ-2000\config.json" />
+    <None Include="QASample\Zeta_ELSZ-2000\說明.xlsx" />
+    <None Include="WeyuSPCApp.docx" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="AppJSR.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Resources\ExcelToSPC.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\WeyuFileParserForSPC\WeyuFileParserForSPC.csproj">
+      <Project>{232b3590-c368-4c18-a858-d11d0efb71f5}</Project>
+      <Name>WeyuFileParserForSPC</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\..\WeyuModels\WeyuCore_H5.csproj">
+      <Project>{A14D7AA3-F369-4387-A38A-0BC227FBD1F5}</Project>
+      <Name>WeyuCore_H5</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="gxps\gxps.exe">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="gxps\gxpsdll64.dll">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <Import Project="..\..\packages\System.ValueTuple.4.6.1\build\net471\System.ValueTuple.targets" Condition="Exists('..\..\packages\System.ValueTuple.4.6.1\build\net471\System.ValueTuple.targets')" />
+  <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
+    <PropertyGroup>
+      <ErrorText>此專案參考這部電腦上所缺少的 NuGet 套件。請啟用 NuGet 套件還原，以下載該套件。如需詳細資訊，請參閱 http://go.microsoft.com/fwlink/?LinkID=322105。缺少的檔案是 {0}。</ErrorText>
+    </PropertyGroup>
+    <Error Condition="!Exists('..\..\packages\System.ValueTuple.4.6.1\build\net471\System.ValueTuple.targets')" Text="$([System.String]::Format('$(ErrorText)', '..\..\packages\System.ValueTuple.4.6.1\build\net471\System.ValueTuple.targets'))" />
+  </Target>
+</Project>

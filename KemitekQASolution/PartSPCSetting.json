@@ -1,0 +1,1844 @@
+[
+  {
+    "PartCategory": "ADD-1016-011(200L PE)(HVM)",
+    "SPCGroup": "AGC-OQC(Analysis)",
+    "SPCFile": "ADD-1016-011 檢驗數據",
+    "SPCType": "Normal"
+  },
+  {
+    "PartCategory": "CES-330XD1E-001(200L PE)(HVM)",
+    "SPCGroup": "AGC-OQC(Analysis)",
+    "SPCFile": "SVM-CES-330XD1E-001 檢驗數據",
+    "SPCType": "Normal"
+  },
+  {
+    "PartCategory": "CES-330XD1E-001(200L PE)(SVM)",
+    "SPCGroup": "AGC-OQC(Analysis)",
+    "SPCFile": "SVM-CES-330XD1E-001 檢驗數據",
+    "SPCType": "Normal"
+  },
+  {
+    "PartCategory": "CES-333F-2.0 (200KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis)",
+    "SPCFile": "UMC-CES-333F-2.0 檢驗數據",
+    "SPCType": "Normal"
+  },
+  {
+    "PartCategory": "CES-333F-2.5 (200KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis)",
+    "SPCFile": "tsmc-CES-333F-2.5 檢驗數據",
+    "SPCType": "Normal"
+  },
+  {
+    "PartCategory": "CES-333F-2.5 (200KG / PE) 新混批",
+    "SPCGroup": "AGC-OQC(Analysis)",
+    "SPCFile": "tsmc-CES-333F-2.5 檢驗數據",
+    "SPCType": "Normal"
+  },
+  {
+    "PartCategory": "CES-333F-2.5 (200KG / PE)(N-T)",
+    "SPCGroup": "AGC-OQC(Analysis)",
+    "SPCFile": "MXIC-CES-333F-2.5 檢驗數據",
+    "SPCType": "Normal"
+  },
+  {
+    "PartCategory": "CES-333F-2.5 (200KG / PE)新混批",
+    "SPCGroup": "AGC-OQC(Analysis)",
+    "SPCFile": "tsmc-CES-333F-2.5 檢驗數據",
+    "SPCType": "Normal"
+  },
+  {
+    "PartCategory": "CES-333F-2.5 (20KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis)",
+    "SPCFile": "SMIC-CES-333F-2.5 檢驗數據",
+    "SPCType": "Normal"
+  },
+  {
+    "PartCategory": "CES-333F-2.5(N-T)(200KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis)",
+    "SPCFile": "MXIC-CES-333F-2.5 檢驗數據",
+    "SPCType": "Normal"
+  },
+  {
+    "PartCategory": "CES-333FM-2.5 (200KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis)",
+    "SPCFile": "tsmc-CES-333FM-2.5 檢驗數據",
+    "SPCType": "Normal"
+  },
+  {
+    "PartCategory": "CES-333FM-2.5 (200KG / PE)(N-T)",
+    "SPCGroup": "AGC-OQC(Analysis)",
+    "SPCFile": "non-T-CES-333FM-2.5 檢驗數據",
+    "SPCType": "Normal"
+  },
+  {
+    "PartCategory": "CES-333FP-2.5 (200KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis)",
+    "SPCFile": "tsmc-CES-333FP-2.5 檢驗數據",
+    "SPCType": "Normal"
+  },
+  {
+    "PartCategory": "CES-333FP-2.5(200KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis)",
+    "SPCFile": "tsmc-CES-333FP-2.5 檢驗數據",
+    "SPCType": "Normal"
+  },
+  {
+    "PartCategory": "CES-333FQ-2.5 (200KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis)",
+    "SPCFile": "tsmc-CES-333FQ-2.5 檢驗數據",
+    "SPCType": "Normal"
+  },
+  {
+    "PartCategory": "CES-4100-10(200L PE)(HVM)",
+    "SPCGroup": "AGC-OQC(Analysis)",
+    "SPCFile": "CES-4100-10 檢驗數據",
+    "SPCType": "Normal"
+  },
+  {
+    "PartCategory": "CES-5003-2.5 (200KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis)",
+    "SPCFile": "CES-5003-2.5 2T 檢驗數據",
+    "SPCType": "Normal"
+  },
+  {
+    "PartCategory": "CES-5003-2.5 (200KG / PE)(N-T)",
+    "SPCGroup": "AGC-OQC(Analysis)",
+    "SPCFile": "non-T-CES-5003-2.5 檢驗數據",
+    "SPCType": "Normal"
+  },
+  {
+    "PartCategory": "CES-5023-J001(200L PE)(SVM)",
+    "SPCGroup": "AGC-OQC(Analysis)",
+    "SPCFile": "CES-5023-J002 檢驗數據",
+    "SPCType": "Normal"
+  },
+  {
+    "PartCategory": "CES-5023-J002(200L PE)(HVM)",
+    "SPCGroup": "AGC-OQC(Analysis)",
+    "SPCFile": "CES-5023-J002 檢驗數據",
+    "SPCType": "Normal"
+  },
+  {
+    "PartCategory": "CES-5023-J002(200L PE)(SVM)",
+    "SPCGroup": "AGC-OQC(Analysis)",
+    "SPCFile": "CES-5023-J002 檢驗數據",
+    "SPCType": "Normal"
+  },
+  {
+    "PartCategory": "ADD-1016-011(200L PE)(HVM)",
+    "SPCGroup": "AGC-OQC(Analysis)",
+    "SPCFile": "ADD-1016-011 金屬不純物",
+    "SPCType": "Metal"
+  },
+  {
+    "PartCategory": "CES-330XD1E-001(200L PE)(HVM)",
+    "SPCGroup": "AGC-OQC(Analysis)",
+    "SPCFile": "SVM-CES-330XD1E-001 金屬不純物",
+    "SPCType": "Metal"
+  },
+  {
+    "PartCategory": "CES-330XD1E-001(200L PE)(SVM)",
+    "SPCGroup": "AGC-OQC(Analysis)",
+    "SPCFile": "SVM-CES-330XD1E-001 金屬不純物",
+    "SPCType": "Metal"
+  },
+  {
+    "PartCategory": "CES-333F-2.0 (200KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis)",
+    "SPCFile": "UMC-CES-333F-2.0-金屬不純物(Metallic-impurities)",
+    "SPCType": "Metal"
+  },
+  {
+    "PartCategory": "CES-333F-2.5 (200KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis)",
+    "SPCFile": "tsmc-CES-333F-2.5-金屬不純物(Metallic-impurities)",
+    "SPCType": "Metal"
+  },
+  {
+    "PartCategory": "CES-333F-2.5 (200KG / PE) 新混批",
+    "SPCGroup": "AGC-OQC(Analysis)",
+    "SPCFile": "tsmc-CES-333F-2.5-金屬不純物(Metallic-impurities)",
+    "SPCType": "Metal"
+  },
+  {
+    "PartCategory": "CES-333F-2.5 (200KG / PE)(N-T)",
+    "SPCGroup": "AGC-OQC(Analysis)",
+    "SPCFile": "MXIC-CES-333F-2.5-金屬不純物(Metallic-impurities)",
+    "SPCType": "Metal"
+  },
+  {
+    "PartCategory": "CES-333F-2.5 (200KG / PE)新混批",
+    "SPCGroup": "AGC-OQC(Analysis)",
+    "SPCFile": "tsmc-CES-333F-2.5-金屬不純物(Metallic-impurities)",
+    "SPCType": "Metal"
+  },
+  {
+    "PartCategory": "CES-333F-2.5 (20KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis)",
+    "SPCFile": "SMIC-CES-333F-2.5-金屬不純物(Metallic-impurities)",
+    "SPCType": "Metal"
+  },
+  {
+    "PartCategory": "CES-333F-2.5(N-T)(200KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis)",
+    "SPCFile": "MXIC-CES-333F-2.5-金屬不純物(Metallic-impurities)",
+    "SPCType": "Metal"
+  },
+  {
+    "PartCategory": "CES-333FM-2.5 (200KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis)",
+    "SPCFile": "tsmc-CES-333FM-2.5-金屬不純物(Metallic-impurities)",
+    "SPCType": "Metal"
+  },
+  {
+    "PartCategory": "CES-333FM-2.5 (200KG / PE)(N-T)",
+    "SPCGroup": "AGC-OQC(Analysis)",
+    "SPCFile": "non-T-CES-333FM-2.5-金屬不純物(Metallic-impurities)",
+    "SPCType": "Metal"
+  },
+  {
+    "PartCategory": "CES-333FP-2.5 (200KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis)",
+    "SPCFile": "tsmc-CES-333FP-2.5-金屬不純物(Metallic-impurities)",
+    "SPCType": "Metal"
+  },
+  {
+    "PartCategory": "CES-333FP-2.5(200KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis)",
+    "SPCFile": "tsmc-CES-333FP-2.5-金屬不純物(Metallic-impurities)",
+    "SPCType": "Metal"
+  },
+  {
+    "PartCategory": "CES-333FQ-2.5 (200KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis)",
+    "SPCFile": "tsmc-CES-333FQ-2.5-金屬不純物(Metallic-impurities)",
+    "SPCType": "Metal"
+  },
+  {
+    "PartCategory": "CES-4100-10(200L PE)(HVM)",
+    "SPCGroup": "AGC-OQC(Analysis)",
+    "SPCFile": "CES-4100-10 金屬不純物",
+    "SPCType": "Metal"
+  },
+  {
+    "PartCategory": "CES-5003-2.5 (200KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis)",
+    "SPCFile": "CES-5003-2.5 2T 金屬不純物",
+    "SPCType": "Metal"
+  },
+  {
+    "PartCategory": "CES-5003-2.5 (200KG / PE)(N-T)",
+    "SPCGroup": "AGC-OQC(Analysis)",
+    "SPCFile": "non-T-CES-5003-2.5 金屬不純物",
+    "SPCType": "Metal"
+  },
+  {
+    "PartCategory": "CES-5023-J001(200L PE)(SVM)",
+    "SPCGroup": "AGC-OQC(Analysis)",
+    "SPCFile": "CES-5023-J002 金屬不純物",
+    "SPCType": "Metal"
+  },
+  {
+    "PartCategory": "CES-5023-J002(200L PE)(HVM)",
+    "SPCGroup": "AGC-OQC(Analysis)",
+    "SPCFile": "CES-5023-J002 金屬不純物",
+    "SPCType": "Metal"
+  },
+  {
+    "PartCategory": "CES-5023-J002(200L PE)(SVM)",
+    "SPCGroup": "AGC-OQC(Analysis)",
+    "SPCFile": "CES-5023-J002 金屬不純物",
+    "SPCType": "Metal"
+  },
+  {
+    "PartCategory": "CES-5003-2.5 (200KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis)",
+    "SPCFile": "CES-5003-2.5 HPLC",
+    "SPCType": "HPLC"
+  },
+  {
+    "PartCategory": "ADD-1016-011(200L PE)(HVM)",
+    "SPCGroup": "AGC-In Process／IPQC-量產品",
+    "SPCFile": "ADD-1016-011 生產檢查表",
+    "SPCType": "FILL"
+  },
+  {
+    "PartCategory": "CES-330XD1E-001(200L PE)(HVM)",
+    "SPCGroup": "AGC-In Process／IPQC-試作品",
+    "SPCFile": "CES-330XD1E-001 生產檢查表",
+    "SPCType": "FILL"
+  },
+  {
+    "PartCategory": "CES-333F-2.0 (200KG / PE)",
+    "SPCGroup": "AGC-In Process／IPQC-量產品",
+    "SPCFile": "F-2.0_調整&工程分析",
+    "SPCType": "ADJ"
+  },
+  {
+    "PartCategory": "CES-333F-2.0 (200KG / PE)",
+    "SPCGroup": "AGC-In Process／IPQC-量產品",
+    "SPCFile": "F-2.0_-填充用",
+    "SPCType": "FILL"
+  },
+  {
+    "PartCategory": "CES-333F-2.5 (200KG / PE)",
+    "SPCGroup": "AGC-In Process／IPQC-量產品",
+    "SPCFile": "F-2.5(200L)_調整&工程分析",
+    "SPCType": "ADJ"
+  },
+  {
+    "PartCategory": "CES-333F-2.5 (200KG / PE)",
+    "SPCGroup": "AGC-In Process／IPQC-量產品",
+    "SPCFile": "F-2.5(200L)_填充用",
+    "SPCType": "FILL"
+  },
+  {
+    "PartCategory": "CES-333F-2.5 (200KG / PE)(N-T)",
+    "SPCGroup": "AGC-In Process／IPQC-量產品",
+    "SPCFile": "F-2.5(200L)_調整&工程分析",
+    "SPCType": "ADJ"
+  },
+  {
+    "PartCategory": "CES-333F-2.5 (200KG / PE)(N-T)",
+    "SPCGroup": "AGC-In Process／IPQC-量產品",
+    "SPCFile": "F-2.5(200L)_填充用",
+    "SPCType": "FILL"
+  },
+  {
+    "PartCategory": "CES-333F-2.5 (200KG / PE)新混批",
+    "SPCGroup": "AGC-In Process／IPQC-量產品",
+    "SPCFile": "F-2.5(200L)_調整&工程分析",
+    "SPCType": "ADJ"
+  },
+  {
+    "PartCategory": "CES-333F-2.5 (200KG / PE)新混批",
+    "SPCGroup": "AGC-In Process／IPQC-量產品",
+    "SPCFile": "F-2.5(200L)_填充用",
+    "SPCType": "FILL"
+  },
+  {
+    "PartCategory": "CES-333F-2.5 (20KG / PE)",
+    "SPCGroup": "AGC-In Process／IPQC-量產品",
+    "SPCFile": "F-2.5(20L)_調整&工程分析",
+    "SPCType": "ADJ"
+  },
+  {
+    "PartCategory": "CES-333F-2.5 (20KG / PE)",
+    "SPCGroup": "AGC-In Process／IPQC-量產品",
+    "SPCFile": "F-2.5(20L)_填充用",
+    "SPCType": "FILL"
+  },
+  {
+    "PartCategory": "CES-333FM-2.5 (200KG / PE)",
+    "SPCGroup": "AGC-In Process／IPQC-量產品",
+    "SPCFile": "FM-2.5_調整&工程分析",
+    "SPCType": "ADJ"
+  },
+  {
+    "PartCategory": "CES-333FM-2.5 (200KG / PE)",
+    "SPCGroup": "AGC-In Process／IPQC-量產品",
+    "SPCFile": "FM-2.5_填充用",
+    "SPCType": "FILL"
+  },
+  {
+    "PartCategory": "CES-333FM-2.5 (200KG / PE)(N-T)",
+    "SPCGroup": "AGC-In Process／IPQC-量產品",
+    "SPCFile": "FM-2.5_調整&工程分析",
+    "SPCType": "ADJ"
+  },
+  {
+    "PartCategory": "CES-333FM-2.5 (200KG / PE)(N-T)",
+    "SPCGroup": "AGC-In Process／IPQC-量產品",
+    "SPCFile": "FM-2.5_填充用",
+    "SPCType": "FILL"
+  },
+  {
+    "PartCategory": "CES-333FP-2.5 (200KG / PE)",
+    "SPCGroup": "AGC-In Process／IPQC-量產品",
+    "SPCFile": "FP-2.5_調整&工程分析",
+    "SPCType": "ADJ"
+  },
+  {
+    "PartCategory": "CES-333FP-2.5 (200KG / PE)",
+    "SPCGroup": "AGC-In Process／IPQC-量產品",
+    "SPCFile": "FP-2.5_填充用",
+    "SPCType": "FILL"
+  },
+  {
+    "PartCategory": "CES-333FQ-2.5 (200KG / PE)",
+    "SPCGroup": "AGC-In Process／IPQC-量產品",
+    "SPCFile": "FQ-2.5_調整&工程分析",
+    "SPCType": "ADJ"
+  },
+  {
+    "PartCategory": "CES-333FQ-2.5 (200KG / PE)",
+    "SPCGroup": "AGC-In Process／IPQC-量產品",
+    "SPCFile": "FQ-2.5_填充用",
+    "SPCType": "FILL"
+  },
+  {
+    "PartCategory": "CES-4100-10(200L PE)(HVM)",
+    "SPCGroup": "AGC-In Process／IPQC-量產品",
+    "SPCFile": "CES-4100-10生產檢查表",
+    "SPCType": "FILL"
+  },
+  {
+    "PartCategory": "CES-5003-2.5 (200KG / PE)",
+    "SPCGroup": "AGC-In Process／IPQC-量產品",
+    "SPCFile": "CES-5003-2.5_工程分析&生產檢查表(t)",
+    "SPCType": "FILL"
+  },
+  {
+    "PartCategory": "CES-5003-2.5 (200KG / PE)(N-T)",
+    "SPCGroup": "AGC-In Process／IPQC-量產品",
+    "SPCFile": "CES-5003-2.5_工程分析&生產檢查表(non-t)",
+    "SPCType": "FILL"
+  },
+  {
+    "PartCategory": "CES-5023-J002(200L PE)(HVM)",
+    "SPCGroup": "AGC-In Process／IPQC-試作品",
+    "SPCFile": "CES-5023-J002 生產檢查表",
+    "SPCType": "FILL"
+  },
+  {
+    "PartCategory": "6% CompB",
+    "SPCGroup": "AGC-In Process／IPQC-量產品",
+    "SPCFile": "Component_B_循環",
+    "SPCType": "ADJ"
+  },
+  {
+    "PartCategory": "MA-APL-002(半成品)",
+    "SPCGroup": "AGC-In Process／IPQC-試作品",
+    "SPCFile": "半成品-MA-APL-002 調合生產檢查表",
+    "SPCType": "FILL"
+  },
+  {
+    "PartCategory": "MCA-330-10(半成品)",
+    "SPCGroup": "AGC-In Process／IPQC-量產品",
+    "SPCFile": "MCA-330-10_超音波分散",
+    "SPCType": "FILL"
+  },
+  {
+    "PartCategory": "MCB-330-10(半成品)",
+    "SPCGroup": "AGC-In Process／IPQC-量產品",
+    "SPCFile": "MCA-330-10_超音波分散",
+    "SPCType": "FILL"
+  },
+  {
+    "PartCategory": "ME-AC-007,ME-AC-006混合(半成品)",
+    "SPCGroup": "AGC-In Process／IPQC-試作品",
+    "SPCFile": "半成品-ME-AC-007,ME-AC-006 調合生產檢查表",
+    "SPCType": "ADJ"
+  },
+  {
+    "PartCategory": "ME-AC-007,ME-AC-006混合(半成品)",
+    "SPCGroup": "AGC-In Process／IPQC-試作品",
+    "SPCFile": "半成品-ME-AC-007,ME-AC-006 調合生產檢查表",
+    "SPCType": "FILL"
+  },
+  {
+    "PartCategory": "MF-BA-001(半成品)",
+    "SPCGroup": "AGC-In Process／IPQC-試作品",
+    "SPCFile": "半成品-MF-BA-001 調合生產檢查表",
+    "SPCType": "ADJ"
+  },
+  {
+    "PartCategory": "MF-BA-001(半成品)",
+    "SPCGroup": "AGC-In Process／IPQC-試作品",
+    "SPCFile": "半成品-MF-BA-001 調合生產檢查表",
+    "SPCType": "FILL"
+  },
+  {
+    "PartCategory": "6% CompB",
+    "SPCGroup": "AGC-In Process／IPQC-量產品",
+    "SPCFile": "Component_B_濃度分析",
+    "SPCType": "Normal"
+  },
+  {
+    "PartCategory": "ADD-1016-011(200L PE)(HVM)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "pH N1",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-330XD1E-001(200L PE)(HVM)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "pH N1",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-4100-10(200L PE)(HVM)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "pH N1",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-5003-2.5 (200KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "pH N1",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-5023-J002(200L PE)(HVM)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "pH N1",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333F-2.0 (200KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "pH N1",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333F-2.5 (200KG / PE)(N-T)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "pH N1",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333F-2.5 (20KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "pH N1",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333FM-2.5 (200KG / PE)(N-T)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "pH N1",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-5003-2.5 (200KG / PE)(N-T)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "pH N1",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333F-2.5 (200KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "pH N1",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333F-2.5 (200KG / PE)新混批",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "pH N1",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333FM-2.5 (200KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "pH N1",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333FP-2.5 (200KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "pH N1",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333FQ-2.5 (200KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "pH N1",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "ADD-1016-011(200L PE)(HVM)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "pH N2",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-330XD1E-001(200L PE)(HVM)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "pH N2",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-4100-10(200L PE)(HVM)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "pH N2",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-5003-2.5 (200KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "pH N2",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-5023-J002(200L PE)(HVM)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "pH N2",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333F-2.0 (200KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "pH N2",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333F-2.5 (200KG / PE)(N-T)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "pH N2",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333F-2.5 (20KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "pH N2",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333FM-2.5 (200KG / PE)(N-T)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "pH N2",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-5003-2.5 (200KG / PE)(N-T)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "pH N2",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333F-2.5 (200KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "pH N2",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333F-2.5 (200KG / PE)新混批",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "pH N2",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333FM-2.5 (200KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "pH N2",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333FP-2.5 (200KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "pH N2",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333FQ-2.5 (200KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "pH N2",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "ADD-1016-011(200L PE)(HVM)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "密度 N1",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-5003-2.5 (200KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "密度 N1",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-5023-J002(200L PE)(HVM)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "密度 N1",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333F-2.5 (200KG / PE)(N-T)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "密度 N1",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333F-2.5 (20KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "密度 N1",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-5003-2.5 (200KG / PE)(N-T)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "密度 N1",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333F-2.5 (200KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "密度 N1",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333F-2.5 (200KG / PE)新混批",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "密度 N1",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333FM-2.5 (200KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "密度 N1",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333FP-2.5 (200KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "密度 N1",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333FQ-2.5 (200KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "密度 N1",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "ADD-1016-011(200L PE)(HVM)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "密度 N2",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-5003-2.5 (200KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "密度 N2",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-5023-J002(200L PE)(HVM)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "密度 N2",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333F-2.5 (200KG / PE)(N-T)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "密度 N2",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333F-2.5 (20KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "密度 N2",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-5003-2.5 (200KG / PE)(N-T)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "密度 N2",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333F-2.5 (200KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "密度 N2",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333F-2.5 (200KG / PE)新混批",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "密度 N2",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333FM-2.5 (200KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "密度 N2",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333FP-2.5 (200KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "密度 N2",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333FQ-2.5 (200KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "密度 N2",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-330XD1E-001(200L PE)(HVM)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "比重 N1",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-4100-10(200L PE)(HVM)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "比重 N1",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333F-2.0 (200KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "比重 N1",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333FM-2.5 (200KG / PE)(N-T)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "比重 N1",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-330XD1E-001(200L PE)(HVM)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "比重 N2",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-4100-10(200L PE)(HVM)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "比重 N2",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333F-2.0 (200KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "比重 N2",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333FM-2.5 (200KG / PE)(N-T)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "比重 N2",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "ADD-1016-011(200L PE)(HVM)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "導電度 N1",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-330XD1E-001(200L PE)(HVM)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "導電度 N1",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-4100-10(200L PE)(HVM)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "導電度 N1",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-5003-2.5 (200KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "導電度 N1",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-5023-J002(200L PE)(HVM)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "導電度 N1",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-5003-2.5 (200KG / PE)(N-T)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "導電度 N1",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333F-2.5 (200KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "導電度 N1",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333F-2.5 (200KG / PE)新混批",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "導電度 N1",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333FM-2.5 (200KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "導電度 N1",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333FP-2.5 (200KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "導電度 N1",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333FQ-2.5 (200KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "導電度 N1",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "ADD-1016-011(200L PE)(HVM)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "導電度 N2",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-330XD1E-001(200L PE)(HVM)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "導電度 N2",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-4100-10(200L PE)(HVM)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "導電度 N2",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-5003-2.5 (200KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "導電度 N2",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-5023-J002(200L PE)(HVM)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "導電度 N2",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-5003-2.5 (200KG / PE)(N-T)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "導電度 N2",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333F-2.5 (200KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "導電度 N2",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333F-2.5 (200KG / PE)新混批",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "導電度 N2",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333FM-2.5 (200KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "導電度 N2",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333FP-2.5 (200KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "導電度 N2",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333FQ-2.5 (200KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "導電度 N2",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "ADD-1016-011(200L PE)(HVM)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "黏度 N1",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-330XD1E-001(200L PE)(HVM)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "黏度 N1",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-4100-10(200L PE)(HVM)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "黏度 N1",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-5003-2.5 (200KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "黏度 N1",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-5023-J002(200L PE)(HVM)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "黏度 N1",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333F-2.5 (200KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "黏度 N1",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333F-2.5 (200KG / PE)新混批",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "黏度 N1",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333FM-2.5 (200KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "黏度 N1",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333FP-2.5 (200KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "黏度 N1",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333FQ-2.5 (200KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "黏度 N1",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "ADD-1016-011(200L PE)(HVM)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "黏度 N2",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-330XD1E-001(200L PE)(HVM)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "黏度 N2",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-4100-10(200L PE)(HVM)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "黏度 N2",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-5003-2.5 (200KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "黏度 N2",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-5023-J002(200L PE)(HVM)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "黏度 N2",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333F-2.5 (200KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "黏度 N2",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333F-2.5 (200KG / PE)新混批",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "黏度 N2",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333FM-2.5 (200KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "黏度 N2",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333FP-2.5 (200KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "黏度 N2",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333FQ-2.5 (200KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "黏度 N2",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-330XD1E-001(200L PE)(HVM)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "砥粒濃度 N1",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-4100-10(200L PE)(HVM)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "砥粒濃度 N1",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-5003-2.5 (200KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "砥粒濃度 N1",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-5023-J002(200L PE)(HVM)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "砥粒濃度 N1",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333F-2.0 (200KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "砥粒濃度 N1",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333F-2.5 (200KG / PE)(N-T)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "砥粒濃度 N1",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333F-2.5 (20KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "砥粒濃度 N1",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333FM-2.5 (200KG / PE)(N-T)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "砥粒濃度 N1",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-5003-2.5 (200KG / PE)(N-T)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "砥粒濃度 N1",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333F-2.5 (200KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "砥粒濃度 N1",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333F-2.5 (200KG / PE)新混批",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "砥粒濃度 N1",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333FM-2.5 (200KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "砥粒濃度 N1",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333FP-2.5 (200KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "砥粒濃度 N1",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333FQ-2.5 (200KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "砥粒濃度 N1",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-330XD1E-001(200L PE)(HVM)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "砥粒濃度 N2",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-4100-10(200L PE)(HVM)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "砥粒濃度 N2",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-5003-2.5 (200KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "砥粒濃度 N2",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-5023-J002(200L PE)(HVM)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "砥粒濃度 N2",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333F-2.0 (200KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "砥粒濃度 N2",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333F-2.5 (200KG / PE)(N-T)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "砥粒濃度 N2",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333F-2.5 (20KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "砥粒濃度 N2",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333FM-2.5 (200KG / PE)(N-T)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "砥粒濃度 N2",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-5003-2.5 (200KG / PE)(N-T)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "砥粒濃度 N2",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333F-2.5 (200KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "砥粒濃度 N2",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333F-2.5 (200KG / PE)新混批",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "砥粒濃度 N2",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333FM-2.5 (200KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "砥粒濃度 N2",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333FP-2.5 (200KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "砥粒濃度 N2",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333FQ-2.5 (200KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "砥粒濃度 N2",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "ADD-1016-011(200L PE)(HVM)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "LPC(2點) N1",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-330XD1E-001(200L PE)(HVM)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "LPC(2點) N1",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-4100-10(200L PE)(HVM)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "LPC(2點) N1",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-5023-J002(200L PE)(HVM)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "LPC(2點) N1",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333FM-2.5 (200KG / PE)(N-T)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "LPC(2點) N1",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333F-2.0 (200KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "LPC(2點) N1",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333F-2.5 (200KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "LPC(2點) N1",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333F-2.5 (200KG / PE)新混批",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "LPC(2點) N1",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333FM-2.5 (200KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "LPC(2點) N1",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333FP-2.5 (200KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "LPC(2點) N1",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333FQ-2.5 (200KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "LPC(2點) N1",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "ADD-1016-011(200L PE)(HVM)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "LPC(2點) N2",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-330XD1E-001(200L PE)(HVM)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "LPC(2點) N2",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-4100-10(200L PE)(HVM)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "LPC(2點) N2",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-5023-J002(200L PE)(HVM)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "LPC(2點) N2",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333FM-2.5 (200KG / PE)(N-T)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "LPC(2點) N2",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333F-2.0 (200KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "LPC(2點) N2",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333F-2.5 (200KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "LPC(2點) N2",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333F-2.5 (200KG / PE)新混批",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "LPC(2點) N2",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333FM-2.5 (200KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "LPC(2點) N2",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333FP-2.5 (200KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "LPC(2點) N2",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333FQ-2.5 (200KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "LPC(2點) N2",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-5003-2.5 (200KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "LPC(5點) N1",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333F-2.5 (200KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "LPC(5點) N1",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333F-2.5 (200KG / PE)新混批",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "LPC(5點) N1",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333FM-2.5 (200KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "LPC(5點) N1",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333FP-2.5 (200KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "LPC(5點) N1",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333FQ-2.5 (200KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "LPC(5點) N1",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-5003-2.5 (200KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "LPC(5點) N2",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333F-2.5 (200KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "LPC(5點) N2",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333F-2.5 (200KG / PE)新混批",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "LPC(5點) N2",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333FM-2.5 (200KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "LPC(5點) N2",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333FP-2.5 (200KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "LPC(5點) N2",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333FQ-2.5 (200KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "LPC(5點) N2",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-5003-2.5 (200KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "LPC(5點) N3",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333F-2.5 (200KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "LPC(5點) N3",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333F-2.5 (200KG / PE)新混批",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "LPC(5點) N3",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333FM-2.5 (200KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "LPC(5點) N3",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333FP-2.5 (200KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "LPC(5點) N3",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333FQ-2.5 (200KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "LPC(5點) N3",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "ADD-1016-011(200L PE)(HVM)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "LPC(A9000) N1",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-330XD1E-001(200L PE)(HVM)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "LPC(A9000) N1",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-4100-10(200L PE)(HVM)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "LPC(A9000) N1",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-5023-J002(200L PE)(HVM)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "LPC(A9000) N1",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "ADD-1016-011(200L PE)(HVM)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "LPC(A9000) N2",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-330XD1E-001(200L PE)(HVM)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "LPC(A9000) N2",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-4100-10(200L PE)(HVM)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "LPC(A9000) N2",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-5023-J002(200L PE)(HVM)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "LPC(A9000) N2",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-330XD1E-001(200L PE)(HVM)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "PSD N1",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-4100-10(200L PE)(HVM)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "PSD N1",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-5003-2.5 (200KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "PSD N1",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-5023-J002(200L PE)(HVM)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "PSD N1",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333F-2.0 (200KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "PSD N1",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333FM-2.5 (200KG / PE)(N-T)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "PSD N1",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333F-2.5 (200KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "PSD N1",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333F-2.5 (200KG / PE)新混批",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "PSD N1",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333FM-2.5 (200KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "PSD N1",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333FP-2.5 (200KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "PSD N1",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333FQ-2.5 (200KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "PSD N1",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-330XD1E-001(200L PE)(HVM)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "PSD N2",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-4100-10(200L PE)(HVM)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "PSD N2",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-5003-2.5 (200KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "PSD N2",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-5023-J002(200L PE)(HVM)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "PSD N2",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333F-2.0 (200KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "PSD N2",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333FM-2.5 (200KG / PE)(N-T)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "PSD N2",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333F-2.5 (200KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "PSD N2",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333F-2.5 (200KG / PE)新混批",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "PSD N2",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333FM-2.5 (200KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "PSD N2",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333FP-2.5 (200KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "PSD N2",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333FQ-2.5 (200KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "PSD N2",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-330XD1E-001(200L PE)(HVM)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "Zeta",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-4100-10(200L PE)(HVM)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "Zeta",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-5003-2.5 (200KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "Zeta",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-5023-J002(200L PE)(HVM)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "Zeta",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333F-2.5 (200KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "Zeta",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333F-2.5 (200KG / PE)新混批",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "Zeta",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333FM-2.5 (200KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "Zeta",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333FP-2.5 (200KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "Zeta",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333FQ-2.5 (200KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "Zeta",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "ADD-1016-011(200L PE)(HVM)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "Metal raw data",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-330XD1E-001(200L PE)(HVM)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "Metal raw data",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-4100-10(200L PE)(HVM)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "Metal raw data",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-5003-2.5 (200KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "Metal raw data",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-5023-J002(200L PE)(HVM)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "Metal raw data",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333F-2.5 (200KG / PE)(N-T)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "Metal raw data",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333F-2.5 (20KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "Metal raw data",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333FM-2.5 (200KG / PE)(N-T)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "Metal raw data",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-5003-2.5 (200KG / PE)(N-T)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "Metal raw data",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333F-2.5 (200KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "Metal raw data",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333F-2.5 (200KG / PE)新混批",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "Metal raw data",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333FM-2.5 (200KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "Metal raw data",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333FP-2.5 (200KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "Metal raw data",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-333FQ-2.5 (200KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "Metal raw data",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "ADD-1016-011(200L PE)(HVM)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "HPLC raw data N1",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-330XD1E-001(200L PE)(HVM)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "HPLC raw data N1",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-5003-2.5 (200KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "HPLC raw data N1",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-5023-J002(200L PE)(HVM)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "HPLC raw data N1",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "ADD-1016-011(200L PE)(HVM)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "HPLC raw data N2",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-330XD1E-001(200L PE)(HVM)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "HPLC raw data N2",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-5003-2.5 (200KG / PE)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "HPLC raw data N2",
+    "SPCType": "Raw"
+  },
+  {
+    "PartCategory": "CES-5023-J002(200L PE)(HVM)",
+    "SPCGroup": "AGC-OQC(Analysis raw data)",
+    "SPCFile": "HPLC raw data N2",
+    "SPCType": "Raw"
+  }
+]

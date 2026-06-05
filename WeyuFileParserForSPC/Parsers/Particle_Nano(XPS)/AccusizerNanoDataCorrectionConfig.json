@@ -1,0 +1,61 @@
+{
+  "Version": "1.0",
+  "LastUpdated": "2024-01-15T00:00:00",
+  "PartNumbers": {
+    "F-2.5": {
+      "Mode": "AverageThenCorrect",
+      "Description": "F-2.5 nano particle correction",
+      "Formulas": {
+        "0.20~0.29": "AVERAGE * 700-49600000000",
+        "0.29~0.43": "AVERAGE * 700+31500000000",
+        "0.43~0.77": "AVERAGE * 700-1320000000",
+        "0.77~1.03": "AVERAGE * 700",
+        "1.03~18.93": "AVERAGE * 700"
+      }
+    },
+    "FP-2.5": {
+      "Mode": "AverageThenCorrect",
+      "Description": "FP-2.5 nano particle correction",
+      "Formulas": {
+        "0.20~0.29": "AVERAGE * 700-33600000000",
+        "0.29~0.43": "AVERAGE * 700+30600000000",
+        "0.43~0.77": "AVERAGE * 700+60000000",
+        "0.77~1.03": "AVERAGE * 700",
+        "1.03~18.93": "AVERAGE * 700"
+      }
+    },
+    "FQ-2.5": {
+      "Mode": "AverageThenCorrect",
+      "Description": "FQ-2.5 nano particle correction",
+      "Formulas": {
+        "0.20~0.29": "AVERAGE * 700-26200000000",
+        "0.29~0.43": "AVERAGE * 700+32900000000",
+        "0.43~0.77": "AVERAGE * 700-200000000",
+        "0.77~1.03": "AVERAGE * 700",
+        "1.03~18.93": "AVERAGE * 700"
+      }
+    },
+    "FM-2.5": {
+      "Mode": "AverageThenCorrect",
+      "Description": "FM-2.5 nano particle correction",
+      "Formulas": {
+        "0.20~0.29": "AVERAGE * 700-39400000000",
+        "0.29~0.43": "AVERAGE * 700+34700000000",
+        "0.43~0.77": "AVERAGE * 700-820000000",
+        "0.77~1.03": "AVERAGE * 700",
+        "1.03~18.93": "AVERAGE * 700"
+      }
+    },
+    "5003-2.5": {
+      "Mode": "AverageThenCorrect",
+      "Description": "5003-2.5 nano particle correction",
+      "Formulas": {
+        "0.20~0.29": "AVERAGE * 700-13000000000",
+        "0.29~0.43": "AVERAGE * 700+16200000000",
+        "0.43~0.77": "AVERAGE * 700+40000000",
+        "0.77~1.03": "AVERAGE * 700+700000",
+        "1.03~18.93": "AVERAGE * 700"
+      }
+    }
+  }
+}

@@ -1,0 +1,8 @@
+﻿{
+  "EquipmentName": "HPLC",
+  "FileFormat": "Excel",
+  "DataParseType": "HPLC",
+  "IsMultiFile": false,
+  "IsMatel": false,
+  "SPCGroupName": "JSR-OQC"
+}
